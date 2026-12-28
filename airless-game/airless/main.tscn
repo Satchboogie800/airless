@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://cwmv06m0ytcb4"]
+
+[ext_resource type="Script" uid="uid://4pognccyrdvp" path="res://Main.cs" id="1_ig7tw"]
+[ext_resource type="Script" uid="uid://ch3c8e4t2nqy8" path="res://GridView.cs" id="2_0xm2m"]
+
+[node name="main" type="Node2D" unique_id=1689126985]
+script = ExtResource("1_ig7tw")
+
+[node name="GridView" type="Node2D" parent="." unique_id=742331405]
+script = ExtResource("2_0xm2m")
