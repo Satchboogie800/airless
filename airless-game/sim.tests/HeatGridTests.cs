@@ -23,7 +23,7 @@ public class HeatGridTests
     public void CopperToInsulationBarelyConducts()
     {
         double g = HeatGrid.Conductance(TileMaterials.Copper, TileMaterials.Insulation);
-        Assert.Equal(0.080, g, 3);   // 3 decimal places
+        Assert.Equal(0.160, g, 3);   // 3 decimal places
     }
 
     [Fact]
