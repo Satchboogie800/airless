@@ -10,5 +10,5 @@ public static class TileMaterials
     public static readonly TileMaterial Copper     = new("Copper", 385, 8960 * 385 / 1000.0);
     public static readonly TileMaterial Steel      = new("Steel", 50, 7850 * 500 / 1000.0);
     public static readonly TileMaterial Glass      = new("Glass", 1.05, 2500 * 840 / 1000.0);
-    public static readonly TileMaterial Insulation = new("Insulation", 0.04, 50);
+    public static readonly TileMaterial Insulation = new("Insulation", 0.08, 50);
 }
