@@ -4,7 +4,7 @@ using System.Collections.Generic;
 public partial class GridView : Node2D
 {
     const int TileSize = 10;
-	int[,] rooms;
+	Atmosphere air;
     HeatGrid grid = new(64, 64);
 	TileMaterial selectedMaterial = TileMaterials.Copper;
 	
@@ -34,7 +34,7 @@ public partial class GridView : Node2D
                 grid.Mat[x, y] = null;  // vacuum
                 grid.T[x, y] = 300;
             }
-		rooms = RoomFinder.Find(grid);
+		air = new Atmosphere(grid);
     }
 
     public override void _PhysicsProcess(double delta)
@@ -49,7 +49,7 @@ public partial class GridView : Node2D
 			{
 				if (selectedMaterial != null && grid.Mat[x, y] == null) grid.T[x, y] = 300;   // new tile starts at ambient)
 				grid.Mat[x, y] = selectedMaterial;
-				rooms = RoomFinder.Find(grid);
+				air.Rebuild(grid);
 			}
 		}
 		if (Input.IsKeyLabelPressed(Key.K))
@@ -68,6 +68,17 @@ public partial class GridView : Node2D
 				if (grid.Mat[x, y] != null) grid.T[x, y] = 130000;
 			}
 		}
+		if (Input.IsKeyLabelPressed(Key.F)){
+			if (TryGetMouseTile(out int x, out int y) && air.Id[x,y] > 0)
+			{
+				var room = air.Rooms[air.Id[x,y]];
+				room.O2 += 0.0873 * room.Volume;   // 0.0873 mol/m³ = 1% of normal air
+				room.N2 += 0.3284 * room.Volume;   // 0.3284 mol/m³ = 4% of normal air
+			}
+			{
+							}
+		}
+
 		if (Input.IsKeyLabelPressed(Key.Key1)) selectedMaterial = TileMaterials.Copper;
 		if (Input.IsKeyLabelPressed(Key.Key2)) selectedMaterial = TileMaterials.Steel;
 		if (Input.IsKeyLabelPressed(Key.Key3)) selectedMaterial = TileMaterials.Glass;
@@ -83,9 +94,9 @@ public partial class GridView : Node2D
             {
 				if (grid.Mat[x, y] == null)
 				{
-					if (rooms[x,y] > 0)
+					if (air.Id[x,y] > 0)
 					{
-						var roomcolor = Color.FromHsv((rooms[x,y] * 0.15f)% 1f, 0.4f, 0.4f);
+						var roomcolor = Color.FromHsv((air.Id[x,y] * 0.15f)% 1f, 0.4f, 0.4f);
 						DrawRect(new Rect2(x * TileSize, y * TileSize, TileSize, TileSize), roomcolor);
 					}
 					
@@ -105,6 +116,11 @@ public partial class GridView : Node2D
 			if (grid.Mat[mx, my] != null)
 			{
 				DrawString(font, new Vector2(660, 50), $"Tile: {grid.Mat[mx, my].Name}, {grid.T[mx, my]:F1} K");
+			}
+			if (air.Id[mx, my] > 0)
+			{
+				var room = air.Rooms[air.Id[mx, my]];
+				DrawString(font, new Vector2(660, 70), $"Room {air.Id[mx, my]}: {room.Volume:F1} m³, {room.Pressure:F1} Pa");
 			}
 		}
     }

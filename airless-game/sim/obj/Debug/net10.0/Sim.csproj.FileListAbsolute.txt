@@ -11,3 +11,16 @@ C:\dev\airless\airless-game\sim\obj\Debug\net10.0\refint\Sim.dll
 C:\dev\airless\airless-game\sim\obj\Debug\net10.0\Sim.pdb
 C:\dev\airless\airless-game\sim\obj\Debug\net10.0\ref\Sim.dll
 C:\dev\airless\airless-game\sim\obj\Debug\net10.0\Sim.csproj.Up2Date
+D:\Dev\Airless\airless\airless-game\sim\bin\Debug\net10.0\Sim.deps.json
+D:\Dev\Airless\airless\airless-game\sim\bin\Debug\net10.0\Sim.dll
+D:\Dev\Airless\airless\airless-game\sim\bin\Debug\net10.0\Sim.pdb
+D:\Dev\Airless\airless\airless-game\sim\obj\Debug\net10.0\Sim.GeneratedMSBuildEditorConfig.editorconfig
+D:\Dev\Airless\airless\airless-game\sim\obj\Debug\net10.0\Sim.AssemblyInfoInputs.cache
+D:\Dev\Airless\airless\airless-game\sim\obj\Debug\net10.0\Sim.AssemblyInfo.cs
+D:\Dev\Airless\airless\airless-game\sim\obj\Debug\net10.0\Sim.csproj.CoreCompileInputs.cache
+D:\Dev\Airless\airless\airless-game\sim\obj\Debug\net10.0\Sim.sourcelink.json
+D:\Dev\Airless\airless\airless-game\sim\obj\Debug\net10.0\Sim.dll
+D:\Dev\Airless\airless\airless-game\sim\obj\Debug\net10.0\refint\Sim.dll
+D:\Dev\Airless\airless\airless-game\sim\obj\Debug\net10.0\Sim.pdb
+D:\Dev\Airless\airless\airless-game\sim\obj\Debug\net10.0\ref\Sim.dll
+D:\Dev\Airless\airless\airless-game\sim\obj\Debug\net10.0\Sim.csproj.Up2Date

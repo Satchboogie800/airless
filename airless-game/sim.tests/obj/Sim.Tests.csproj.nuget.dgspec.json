@@ -1,24 +1,20 @@
 {
   "format": 1,
   "restore": {
-    "C:\\dev\\airless\\airless-game\\sim.tests\\Sim.Tests.csproj": {}
+    "D:\\Dev\\Airless\\airless\\airless-game\\sim.tests\\Sim.Tests.csproj": {}
   },
   "projects": {
-    "C:\\dev\\airless\\airless-game\\sim.tests\\Sim.Tests.csproj": {
+    "D:\\Dev\\Airless\\airless\\airless-game\\sim.tests\\Sim.Tests.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\dev\\airless\\airless-game\\sim.tests\\Sim.Tests.csproj",
+        "projectUniqueName": "D:\\Dev\\Airless\\airless\\airless-game\\sim.tests\\Sim.Tests.csproj",
         "projectName": "Sim.Tests",
-        "projectPath": "C:\\dev\\airless\\airless-game\\sim.tests\\Sim.Tests.csproj",
+        "projectPath": "D:\\Dev\\Airless\\airless\\airless-game\\sim.tests\\Sim.Tests.csproj",
         "packagesPath": "C:\\Users\\danie\\.nuget\\packages\\",
-        "outputPath": "C:\\dev\\airless\\airless-game\\sim.tests\\obj\\",
+        "outputPath": "D:\\Dev\\Airless\\airless\\airless-game\\sim.tests\\obj\\",
         "projectStyle": "PackageReference",
-        "fallbackFolders": [
-          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
-        ],
         "configFilePaths": [
-          "C:\\Users\\danie\\AppData\\Roaming\\NuGet\\NuGet.Config",
-          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config"
+          "C:\\Users\\danie\\AppData\\Roaming\\NuGet\\NuGet.Config"
         ],
         "originalTargetFrameworks": [
           "net11.0"
@@ -31,8 +27,8 @@
             "framework": "net11.0",
             "targetAlias": "net11.0",
             "projectReferences": {
-              "C:\\dev\\airless\\airless-game\\sim\\Sim.csproj": {
-                "projectPath": "C:\\dev\\airless\\airless-game\\sim\\Sim.csproj"
+              "D:\\Dev\\Airless\\airless\\airless-game\\sim\\Sim.csproj": {
+                "projectPath": "D:\\Dev\\Airless\\airless\\airless-game\\sim\\Sim.csproj"
               }
             }
           }
@@ -401,21 +397,17 @@
         }
       }
     },
-    "C:\\dev\\airless\\airless-game\\sim\\Sim.csproj": {
+    "D:\\Dev\\Airless\\airless\\airless-game\\sim\\Sim.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\dev\\airless\\airless-game\\sim\\Sim.csproj",
+        "projectUniqueName": "D:\\Dev\\Airless\\airless\\airless-game\\sim\\Sim.csproj",
         "projectName": "Sim",
-        "projectPath": "C:\\dev\\airless\\airless-game\\sim\\Sim.csproj",
+        "projectPath": "D:\\Dev\\Airless\\airless\\airless-game\\sim\\Sim.csproj",
         "packagesPath": "C:\\Users\\danie\\.nuget\\packages\\",
-        "outputPath": "C:\\dev\\airless\\airless-game\\sim\\obj\\",
+        "outputPath": "D:\\Dev\\Airless\\airless\\airless-game\\sim\\obj\\",
         "projectStyle": "PackageReference",
-        "fallbackFolders": [
-          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
-        ],
         "configFilePaths": [
-          "C:\\Users\\danie\\AppData\\Roaming\\NuGet\\NuGet.Config",
-          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config"
+          "C:\\Users\\danie\\AppData\\Roaming\\NuGet\\NuGet.Config"
         ],
         "originalTargetFrameworks": [
           "net10.0"
